@@ -7,6 +7,7 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import HomeScreen from './src/screens/HomeScreen';
 import GameScreen from './src/screens/GameScreen';
+import ShopScreen from './src/screens/ShopScreen';
 import { COLORS } from './src/constants/theme';
 
 const Stack = createStackNavigator();
@@ -42,6 +43,7 @@ export default function App() {
         >
           <Stack.Screen name="Home" component={HomeScreen} />
           <Stack.Screen name="Game" component={GameScreen} />
+          <Stack.Screen name="Shop" component={ShopScreen} />
         </Stack.Navigator>
       </NavigationContainer>
     </SafeAreaProvider>
